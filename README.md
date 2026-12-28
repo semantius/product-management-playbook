@@ -1,8 +1,8 @@
 # Product Management Playbook
 
 Free Product Management playbook skill: give it to Meta Muse, Grok Bot or
-Claude Code and your agent builds it for you: Feature, Product, Roadmap,
-Roadmap Item, and more.
+Claude Code and your agent builds it for you: Features, Products, Feedback
+Items, Contacts, and more.
 
 Turn customer signals into a prioritized roadmap and ship features your
 users actually asked for. Your agent builds it as a module on
@@ -14,17 +14,16 @@ records, rules and permissions are yours.
 ## What you get
 
 A working Product Management module. The common setup includes Feature
-backlog, Roadmap planning, Development handoff, Customer feedback, Tagging,
-Initiatives, Release planning, Delivery team assignment, Idea collection,
-Product areas, Product goals.
+backlog, Customer feedback, Roadmaps, Release planning, Initiatives,
+Objectives, Ideas, Prioritization scoring, Release notes, Requirements.
 
-Common setup entities: Feature, Product, Roadmap, Roadmap Item, Development
-Work Item, Feedback, Contact, Customer, Tag, Initiative, Release, Team,
-Idea, Product Area, Objective.
+Common setup entities: Features, Products, Feedback Items, Contacts,
+Customers, Roadmap Items, Roadmaps, Releases, Initiatives, Objectives,
+Ideas, Feature Scores, Scoring Criteria, Release Notes, Requirements.
 
-Also available in the questionnaire: Prioritization scoring, Epics, Feature
-requirements, Requirements documents, Roadmap milestones, Idea voting,
-Feedback insights, Release notes.
+Also available in the questionnaire: Product areas, Key results, Epics,
+Customer interviews, Feedback insights, Competitors, Delivery teams, Status
+updates.
 
 We recommend a short questionnaire first, so the setup fits your
 company. Or your agent can implement the common setup. If a module

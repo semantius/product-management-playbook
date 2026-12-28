@@ -20,7 +20,7 @@ import { spawnSync } from "node:child_process";
 
 const MODULE_NAME = "Product Management";
 const MODULE_SLUG = "product-management";
-const KEY_ENTITIES: string[] = ["Feature","Product","Roadmap","Roadmap Item","Development Work Item","Feedback","Contact","Customer","Tag","Initiative","Release","Team","Idea","Product Area","Objective","Feature Score","Scoring Criterion","Epic","Requirement","Requirements Document","Milestone","Idea Vote","Insight","Release Note"];
+const KEY_ENTITIES: string[] = ["Features","Products","Feedback Items","Contacts","Customers","Roadmap Items","Roadmaps","Releases","Initiatives","Objectives","Ideas","Feature Scores","Scoring Criteria","Release Notes","Requirements","Product Areas","Key Results","Epics","Customer Interviews","Insights","Competitors","Teams","Status Updates"];
 
 type Module = { id: number; module_name: string; module_slug: string };
 type Entity = {
